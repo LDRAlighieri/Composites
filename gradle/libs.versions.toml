@@ -1,7 +1,7 @@
 [versions]
 # Plugins
 agp = "9.5.1"
-composeMultiplatform = "1.12.2"
+composeMultiplatform = "1.13.0"
 dokka = "2.3.0"
 spotless = "8.11.0"
 mavenPublish = "0.37.0"
