@@ -19,7 +19,7 @@ androidxNavigation = "2.10.0"
 androidxPagingCompose = "3.5.3"
 
 # Compose
-composeMaterial3 = "1.9.0"
+composeMaterial3 = "1.13.0"
 composeMaterialIconsExtended = "1.7.3"
 
 # Google
