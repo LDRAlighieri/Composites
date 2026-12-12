@@ -7,10 +7,10 @@ spotless = "8.11.0"
 mavenPublish = "0.37.0"
 bcv = "0.18.2"
 gver = "0.67.0"
-ksp = "2.3.14"
+ksp = "2.3.15"
 
 # Kotlin
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 # Androidx
 androidxCoreSplashscreen = "1.2.0"
